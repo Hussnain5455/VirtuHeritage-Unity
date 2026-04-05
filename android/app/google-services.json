@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "581079387336",
+    "project_id": "virtuheritage-4cbd9",
+    "storage_bucket": "virtuheritage-4cbd9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:581079387336:android:3ae2e0e991f27992ec69fd",
+        "android_client_info": {
+          "package_name": "com.UnityTechnologies.com.unity.template.urpblank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaevONz7HcSykksdF0wbZ8L2w7tVY5ALk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:581079387336:android:4fa56597206322e6ec69fd",
+        "android_client_info": {
+          "package_name": "com.example.todo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaevONz7HcSykksdF0wbZ8L2w7tVY5ALk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
